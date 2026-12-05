@@ -650,7 +650,12 @@
       "rss": "https://codecouple.pl/feed/",
       "twitter": "@CodeCouple_pl"
     },
-    {
+        {
+      "bookmarkableId": "artur-scigajlo",
+      "name": "Artur Ścigajło",
+      "rss": "https://java-architect.blogspot.com/feeds/posts/default/-/java"
+    },
+{
       "bookmarkableId": "pawel-zajaczkowski",
       "name": "Paweł Zajączkowski",
       "rss": "https://howtotrainyourjava.com/feed/",
